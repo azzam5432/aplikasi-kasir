@@ -1,0 +1,18 @@
+C:\Users\lenovo\source\repos\tugas kp 1\bin\Release\tugas kp 1.exe.config
+C:\Users\lenovo\source\repos\tugas kp 1\bin\Release\tugas kp 1.exe
+C:\Users\lenovo\source\repos\tugas kp 1\bin\Release\tugas kp 1.pdb
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas kp 1.csproj.AssemblyReference.cache
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.admin1.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.admin2.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.admin3.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.admin4.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.admin5.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.Form1.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.gudang1.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.gudang2.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.kasir1.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas_kp_1.Properties.Resources.resources
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas kp 1.csproj.GenerateResource.cache
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas kp 1.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas kp 1.exe
+C:\Users\lenovo\source\repos\tugas kp 1\obj\Release\tugas kp 1.pdb

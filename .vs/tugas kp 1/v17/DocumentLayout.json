@@ -1,0 +1,312 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|c:\\users\\lenovo\\source\\repos\\kerja project1\\admin1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:admin1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\kasir1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:kasir1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:gudang2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:gudang1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:admin3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:admin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:admin1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\kasir1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:kasir1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:admin3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:admin3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\kasir1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:kasir1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:admin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:gudang2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:gudang1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|C:\\Users\\lenovo\\source\\repos\\kerja project1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C0E1BD-9627-4BB8-BE45-27A4ED1B8343}|tugas kp 1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T04:54:36.547Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "admin1.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin1.cs",
+              "RelativeDocumentMoniker": "admin1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin1.cs",
+              "RelativeToolTip": "admin1.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAuwGwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T23:30:18.691Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "admin2.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin2.cs",
+              "RelativeDocumentMoniker": "admin2.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin2.cs",
+              "RelativeToolTip": "admin2.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAIAwwAEBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:09:09.87Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "admin3.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin3.cs",
+              "RelativeDocumentMoniker": "admin3.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin3.cs",
+              "RelativeToolTip": "admin3.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAuwLQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T14:52:48.236Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "gudang1.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang1.cs",
+              "RelativeDocumentMoniker": "gudang1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang1.cs",
+              "RelativeToolTip": "gudang1.cs",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAgwDYBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T04:27:49.125Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "gudang2.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang2.cs",
+              "RelativeDocumentMoniker": "gudang2.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang2.cs",
+              "RelativeToolTip": "gudang2.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA3wDIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:05:27.095Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "kasir1.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\kasir1.cs",
+              "RelativeDocumentMoniker": "kasir1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\kasir1.cs",
+              "RelativeToolTip": "kasir1.cs",
+              "ViewState": "AgIAAJ0BAAAAAAAAAAAYwLkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T12:54:27.316Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\tugas kp 1\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\tugas kp 1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T02:12:53.193Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "admin1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin1.cs",
+              "RelativeDocumentMoniker": "admin1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\tugas kp 1\\admin1.cs [Design]",
+              "RelativeToolTip": "..\\tugas kp 1\\admin1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T02:26:21.988Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "admin2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin2.cs",
+              "RelativeDocumentMoniker": "admin2.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\tugas kp 1\\admin2.cs [Design]",
+              "RelativeToolTip": "..\\tugas kp 1\\admin2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T03:28:33.537Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "admin3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin3.cs",
+              "RelativeDocumentMoniker": "admin3.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\tugas kp 1\\admin3.cs [Design]",
+              "RelativeToolTip": "..\\tugas kp 1\\admin3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T14:50:46.547Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "gudang1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang1.cs",
+              "RelativeDocumentMoniker": "gudang1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\tugas kp 1\\gudang1.cs [Design]",
+              "RelativeToolTip": "..\\tugas kp 1\\gudang1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T06:51:32.226Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "gudang2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\gudang2.cs",
+              "RelativeDocumentMoniker": "gudang2.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\tugas kp 1\\gudang2.cs [Design]",
+              "RelativeToolTip": "..\\tugas kp 1\\gudang2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:02:33.812Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "kasir1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\kasir1.cs",
+              "RelativeDocumentMoniker": "kasir1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\tugas kp 1\\kasir1.cs [Design]",
+              "RelativeToolTip": "..\\tugas kp 1\\kasir1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T14:54:06.961Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "admin3.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin3.Designer.cs",
+              "RelativeDocumentMoniker": "admin3.Designer.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\admin3.Designer.cs",
+              "RelativeToolTip": "admin3.Designer.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:28:48.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "kasir1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\kasir1.Designer.cs",
+              "RelativeDocumentMoniker": "kasir1.Designer.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\kasir1.Designer.cs",
+              "RelativeToolTip": "kasir1.Designer.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAQwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:55:04.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "session.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\session.cs",
+              "RelativeDocumentMoniker": "session.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\kerja project1\\session.cs",
+              "RelativeToolTip": "session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T04:59:32.916Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
